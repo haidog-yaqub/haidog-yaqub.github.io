@@ -2,6 +2,7 @@
 title:          "VoiceTrace: A Benchmark and Retrieval Framework for Who-Said-What Speech Retrieval"
 date:           2026-09-16
 selected:       false
+hidden:         true
 type:           publication
 tags:           ["voice", "understanding"]
 keywords:       ["Audio Understanding"]
